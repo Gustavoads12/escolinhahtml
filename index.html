@@ -730,29 +730,5 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 		<script>
 			self.__next_f.push([1,"9:null\nd:[[\"$\",\"title\",\"0\",{\"children\":\"Kit Atividades Grafismo Fonético Infantil\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"O Método que já ajudou mais de 10.000 crianças com DIFICULDADE e ATRASO a desenvolver a linguagem e a escrita\"}],[\"$\",\"meta\",\"2\",{\"name\":\"generator\",\"content\":\"v0.app\"}]]\n"])
 		</script>
-
-		<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    // Seleciona APENAS os links que realmente vão para o checkout da PerfectPay
-    const checkoutButtons = document.querySelectorAll('a[href^="https://go.perfectpay.com.br"]');
-
-    checkoutButtons.forEach(button => {
-      button.addEventListener("click", function() {
-        try {
-          if (typeof ttq !== "undefined") {
-            ttq.track("InitiateCheckout");
-            console.log("✅ Evento InitiateCheckout enviado para o TikTok");
-          } else {
-            console.warn("⚠️ ttq não encontrado — verifique se o Pixel TikTok está carregando antes desse script.");
-          }
-        } catch (e) {
-          console.error("Erro ao enviar evento TikTok:", e);
-        }
-      });
-    });
-  });
-</script>
-
-		
 	</body>
 </html>
